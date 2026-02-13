@@ -23,6 +23,7 @@
   line-height: var(--lm-type-body-line);
   padding: 0 16px;
   outline: none;
+  cursor: text;
   transition: border-color 0.15s ease;
 }
 
@@ -45,6 +46,10 @@
 .lm-input__field.lm-input__field--state-error {
   border-width: 2px;
   border-color: var(--lm-input-border-error);
+}
+
+.lm-input__field:disabled {
+  cursor: not-allowed;
 }
 
 .lm-input__error {
