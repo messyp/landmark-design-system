@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "description": "Raw primitive design tokens derived from Figma variables.",
+    "source": "Atom Design System Figma file"
+  },
+  "color": {
+    "accent": {
+      "500": "#ff7800"
+    },
+    "theme": {
+      "hover": "#ff9332",
+      "active": "#f3b072",
+      "accentBg": "#fcebdb",
+      "activeBg": "#ffd6b2",
+      "focus": "#1351d8"
+    },
+    "greys": {
+      "a0": "#ffffff",
+      "a10": "#e8ebf0"
+    },
+    "ink": {
+      "900": "#0e2033",
+      "800": "#192b3d",
+      "600": "#5d6b7a",
+      "050": "#f1f3f6"
+    },
+    "text": {
+      "placeholder": "#a9b2bc"
+    },
+    "line": {
+      "default": "#dde2e8"
+    },
+    "disabled": {
+      "text": "#c3cad2",
+      "background": "#dde2e8",
+      "skeleton": "#e7ebee"
+    },
+    "status": {
+      "alert": {
+        "text": "#da0134",
+        "block": "#e31738",
+        "tint": "#ffeced"
+      },
+      "warning": {
+        "text": "#946a00",
+        "block": "#ffcd00",
+        "tint": "#fff9e6"
+      },
+      "success": {
+        "text": "#00805e",
+        "block": "#00a97d",
+        "tint": "#e6faf2"
+      }
+    }
+  },
+  "spacing": {
+    "3": "12px",
+    "4": "16px",
+    "6": "24px",
+    "8": "32px",
+    "11": "44px",
+    "13": "52px",
+    "20": "80px"
+  },
+  "radius": {
+    "sm": "4px",
+    "lg": "8px"
+  },
+  "size": {
+    "button": {
+      "height": "52px",
+      "minWidth": "100px"
+    },
+    "iconInset": "12px",
+    "buttonPaddingX": "20px",
+    "buttonTertiaryPaddingX": "4px"
+  },
+  "fontFamily": {
+    "base": "\"Source Sans 3\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Arial, sans-serif"
+  },
+  "typography": {
+    "display": {
+      "fontSize": "46px",
+      "lineHeight": "60px",
+      "fontWeight": 400
+    },
+    "h1": {
+      "fontSize": "36px",
+      "lineHeight": "47px",
+      "fontWeight": 600
+    },
+    "h2": {
+      "fontSize": "28px",
+      "lineHeight": "36px",
+      "fontWeight": 600
+    },
+    "h3": {
+      "fontSize": "20px",
+      "lineHeight": "26px",
+      "fontWeight": 600
+    },
+    "body": {
+      "fontSize": "16px",
+      "lineHeight": "20px",
+      "fontWeight": 400
+    },
+    "bodySemibold": {
+      "fontSize": "16px",
+      "lineHeight": "20px",
+      "fontWeight": 600
+    },
+    "caption": {
+      "fontSize": "14px",
+      "lineHeight": "18px",
+      "fontWeight": 400
+    }
+  },
+  "effect": {
+    "liftedShadow": "0 3px 70px rgba(0, 0, 0, 0.2)"
+  }
+}

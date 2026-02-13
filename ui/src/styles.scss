@@ -1,0 +1,17 @@
+@import '../../tokens/dist/tokens.css';
+@import '../node_modules/@fortawesome/fontawesome-free/css/all.min.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--lm-font-family-base);
+  background: #f6f7f9;
+  color: var(--lm-color-text-body);
+}

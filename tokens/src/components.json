@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "description": "Component-scoped tokens that consume semantic tokens."
+  },
+  "button": {
+    "height": "{size.button.height}",
+    "minWidth": "{size.button.minWidth}",
+    "paddingX": "{size.buttonPaddingX}",
+    "tertiaryPaddingX": "{size.buttonTertiaryPaddingX}",
+    "iconInset": "{size.iconInset}",
+    "radius": "{radius.sm}",
+    "font": "{typography.bodySemibold}",
+    "color": {
+      "text": "{color.greys.a0}",
+      "background": "{color.accent.500}",
+      "hover": "{color.theme.hover}",
+      "active": "{color.theme.active}",
+      "secondaryBgHover": "{color.theme.hover}",
+      "tertiaryBgHover": "{color.theme.accentBg}",
+      "tertiaryBgActive": "{color.theme.activeBg}",
+      "focusRing": "{color.theme.focus}",
+      "disabledText": "{color.disabled.text}",
+      "disabledBg": "{color.disabled.background}",
+      "skeletonBg": "{color.disabled.skeleton}"
+    }
+  },
+  "pill": {
+    "radius": "{radius.sm}",
+    "height": "{size.button.height}",
+    "font": "{typography.bodySemibold}",
+    "status": {
+      "alert": {
+        "text": "{color.status.alert.text}",
+        "background": "{color.status.alert.tint}",
+        "indicator": "{color.status.alert.block}"
+      },
+      "warning": {
+        "text": "{color.status.warning.text}",
+        "background": "{color.status.warning.tint}",
+        "indicator": "{color.status.warning.block}"
+      },
+      "success": {
+        "text": "{color.status.success.text}",
+        "background": "{color.status.success.tint}",
+        "indicator": "{color.status.success.block}"
+      }
+    }
+  },
+  "input": {
+    "height": "{size.button.height}",
+    "radius": "{radius.sm}",
+    "borderColor": "{color.line.default}",
+    "borderHover": "{color.theme.hover}",
+    "borderActive": "{color.accent.500}",
+    "borderError": "{color.status.alert.block}",
+    "surface": "{color.greys.a0}",
+    "textColor": "{color.ink.800}",
+    "placeholderColor": "{color.text.placeholder}",
+    "labelColor": "{color.ink.800}",
+    "errorText": "{color.status.alert.block}",
+    "skeletonBg": "{color.disabled.skeleton}"
+  },
+  "layout": {
+    "pageGutter": "{spacing.8}",
+    "sectionGap": "{spacing.20}",
+    "cardRadius": "{radius.lg}",
+    "shadow": "{effect.liftedShadow}"
+  }
+}

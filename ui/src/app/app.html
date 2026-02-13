@@ -1,0 +1,83 @@
+<main class="page">
+  <h1>Landmark Components Showcase</h1>
+  <p class="intro">Token-driven Angular components aligned to Figma variants and states.</p>
+
+  <section class="interactive" aria-label="Interactive button playground">
+    <h2>Interactive Playground</h2>
+    <p>Hover, click, and tab through these buttons to see real interaction states.</p>
+    <div class="interactive__row">
+      @for (item of interactiveVariants; track item.variant) {
+        <div class="interactive__cell">
+          <div class="interactive__label">{{ item.label }}</div>
+          <lm-button [variant]="item.variant" label="Button"></lm-button>
+        </div>
+      }
+      <div class="interactive__cell">
+        <div class="interactive__label">Disabled</div>
+        <lm-button variant="primary" [disabled]="true" label="Button"></lm-button>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="section-title">Reference Matrix (Figma States)</h2>
+  <section class="matrix" aria-label="Button matrix">
+    <div class="matrix__header"></div>
+    @for (state of states; track state) {
+      <div class="matrix__header">{{ state }}</div>
+    }
+
+    @for (row of variantRows; track row.variant) {
+      <div class="matrix__label">{{ row.label }}</div>
+      @for (state of states; track state) {
+        <div class="matrix__cell">
+          <lm-button [variant]="row.variant" [state]="state" label="Button"></lm-button>
+        </div>
+      }
+    }
+
+    <div class="matrix__label">Skeleton</div>
+    <div class="matrix__cell">
+      <lm-button variant="skeleton" state="default" label="Button"></lm-button>
+    </div>
+    <div class="matrix__cell"></div>
+    <div class="matrix__cell"></div>
+    <div class="matrix__cell"></div>
+    <div class="matrix__cell"></div>
+  </section>
+
+  <h2 class="section-title">Input Interactive Playground</h2>
+  <section class="interactive" aria-label="Interactive input playground">
+    <h2>Interactive Playground</h2>
+    <p>Hover and focus this input to see natural interaction states.</p>
+    <div class="interactive__row">
+      <div class="interactive__cell">
+        <div class="interactive__label">Default</div>
+        <lm-input label="Label text" placeholder="Placeholder text"></lm-input>
+      </div>
+      <div class="interactive__cell">
+        <div class="interactive__label">Error</div>
+        <lm-input
+          label="Label text"
+          placeholder="Placeholder text"
+          state="error"
+          errorMessage="An error message"
+        ></lm-input>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="section-title">Input Reference Matrix (Figma States)</h2>
+  <section class="input-matrix" aria-label="Input matrix">
+    @for (state of inputStates; track state) {
+      <div class="input-matrix__cell">
+        <div class="interactive__label">{{ state }}</div>
+        <lm-input
+          label="Label text"
+          placeholder="Placeholder text"
+          [state]="state"
+          errorMessage="An error message"
+        ></lm-input>
+      </div>
+    }
+  </section>
+</main>

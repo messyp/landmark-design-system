@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "description": "Semantic design tokens that reference primitives.",
+    "strategy": "foundation -> semantic -> component"
+  },
+  "color": {
+    "background": {
+      "default": "{color.greys.a0}",
+      "surface": "{color.greys.a0}"
+    },
+    "text": {
+      "header": "{color.ink.900}",
+      "body": "{color.ink.800}",
+      "bodyLight": "{color.ink.600}",
+      "placeholder": "{color.text.placeholder}",
+      "inverseHeader": "{color.greys.a0}",
+      "inverseBody": "{color.ink.050}"
+    },
+    "line": {
+      "default": "{color.line.default}"
+    },
+    "action": {
+      "primary": "{color.accent.500}",
+      "hover": "{color.theme.hover}",
+      "active": "{color.theme.active}"
+    },
+    "focus": {
+      "ring": "{color.theme.focus}"
+    },
+    "status": {
+      "alert": {
+        "text": "{color.status.alert.text}",
+        "surface": "{color.status.alert.tint}",
+        "strong": "{color.status.alert.block}"
+      },
+      "warning": {
+        "text": "{color.status.warning.text}",
+        "surface": "{color.status.warning.tint}",
+        "strong": "{color.status.warning.block}"
+      },
+      "success": {
+        "text": "{color.status.success.text}",
+        "surface": "{color.status.success.tint}",
+        "strong": "{color.status.success.block}"
+      }
+    }
+  },
+  "space": {
+    "xs": "{spacing.3}",
+    "sm": "{spacing.4}",
+    "md": "{spacing.6}",
+    "lg": "{spacing.8}",
+    "xl": "{spacing.13}",
+    "xxl": "{spacing.20}"
+  },
+  "radius": {
+    "control": "{radius.sm}",
+    "container": "{radius.lg}"
+  },
+  "typography": {
+    "display": "{typography.display}",
+    "h1": "{typography.h1}",
+    "h2": "{typography.h2}",
+    "h3": "{typography.h3}",
+    "body": "{typography.body}",
+    "bodySemibold": "{typography.bodySemibold}",
+    "caption": "{typography.caption}"
+  },
+  "shadow": {
+    "lifted": "{effect.liftedShadow}"
+  }
+}

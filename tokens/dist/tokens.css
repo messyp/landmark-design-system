@@ -1,0 +1,132 @@
+:root {
+  /* Brand + primitives */
+  --lm-color-accent-500: #ff7800;
+  --lm-color-theme-hover: #ff9332;
+  --lm-color-theme-active: #f3b072;
+  --lm-color-theme-accent-bg: #fcebdb;
+  --lm-color-theme-active-bg: #ffd6b2;
+  --lm-color-focus-ring: #1351d8;
+  --lm-color-greys-a0: #ffffff;
+  --lm-color-greys-a10: #e8ebf0;
+  --lm-color-ink-900: #0e2033;
+  --lm-color-ink-800: #192b3d;
+  --lm-color-ink-600: #5d6b7a;
+  --lm-color-ink-050: #f1f3f6;
+  --lm-color-text-placeholder: #a9b2bc;
+  --lm-color-line-default: #dde2e8;
+  --lm-color-disabled-text: #c3cad2;
+  --lm-color-disabled-bg: #dde2e8;
+  --lm-color-disabled-skeleton: #e7ebee;
+
+  /* Status primitives */
+  --lm-color-status-alert-text: #da0134;
+  --lm-color-status-alert-block: #e31738;
+  --lm-color-status-alert-tint: #ffeced;
+  --lm-color-status-warning-text: #946a00;
+  --lm-color-status-warning-block: #ffcd00;
+  --lm-color-status-warning-tint: #fff9e6;
+  --lm-color-status-success-text: #00805e;
+  --lm-color-status-success-block: #00a97d;
+  --lm-color-status-success-tint: #e6faf2;
+
+  /* Semantic colors */
+  --lm-color-background-default: var(--lm-color-greys-a0);
+  --lm-color-background-surface: var(--lm-color-greys-a0);
+  --lm-color-text-header: var(--lm-color-ink-900);
+  --lm-color-text-body: var(--lm-color-ink-800);
+  --lm-color-text-body-light: var(--lm-color-ink-600);
+  --lm-color-text-inverse-header: var(--lm-color-greys-a0);
+  --lm-color-text-inverse-body: var(--lm-color-ink-050);
+  --lm-color-action-primary: var(--lm-color-accent-500);
+  --lm-color-action-hover: var(--lm-color-theme-hover);
+  --lm-color-action-active: var(--lm-color-theme-active);
+
+  --lm-color-status-alert-surface: var(--lm-color-status-alert-tint);
+  --lm-color-status-warning-surface: var(--lm-color-status-warning-tint);
+  --lm-color-status-success-surface: var(--lm-color-status-success-tint);
+
+  /* Spacing */
+  --lm-space-xs: 12px;
+  --lm-space-sm: 16px;
+  --lm-space-md: 24px;
+  --lm-space-lg: 32px;
+  --lm-space-xl: 52px;
+  --lm-space-xxl: 80px;
+
+  /* Radius */
+  --lm-radius-control: 4px;
+  --lm-radius-container: 8px;
+
+  /* Typography family */
+  --lm-font-family-base: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Typography scales */
+  --lm-type-display-size: 46px;
+  --lm-type-display-line: 60px;
+  --lm-type-display-weight: 400;
+
+  --lm-type-h1-size: 36px;
+  --lm-type-h1-line: 47px;
+  --lm-type-h1-weight: 600;
+
+  --lm-type-h2-size: 28px;
+  --lm-type-h2-line: 36px;
+  --lm-type-h2-weight: 600;
+
+  --lm-type-h3-size: 20px;
+  --lm-type-h3-line: 26px;
+  --lm-type-h3-weight: 600;
+
+  --lm-type-body-size: 16px;
+  --lm-type-body-line: 20px;
+  --lm-type-body-weight: 400;
+
+  --lm-type-body-semibold-size: 16px;
+  --lm-type-body-semibold-line: 20px;
+  --lm-type-body-semibold-weight: 600;
+
+  --lm-type-caption-size: 14px;
+  --lm-type-caption-line: 18px;
+  --lm-type-caption-weight: 400;
+
+  /* Elevation */
+  --lm-shadow-lifted: 0 3px 70px rgba(0, 0, 0, 0.2);
+
+  /* Component references */
+  --lm-button-height: 52px;
+  --lm-button-min-width: 100px;
+  --lm-button-padding-x: 20px;
+  --lm-button-padding-x-tertiary: 4px;
+  --lm-button-icon-inset: 12px;
+  --lm-button-radius: var(--lm-radius-control);
+  --lm-button-bg-primary: var(--lm-color-action-primary);
+  --lm-button-bg-primary-hover: var(--lm-color-action-hover);
+  --lm-button-bg-primary-active: var(--lm-color-action-active);
+  --lm-button-bg-primary-disabled: var(--lm-color-disabled-bg);
+  --lm-button-bg-secondary-hover: var(--lm-color-theme-hover);
+  --lm-button-bg-secondary-active: var(--lm-color-accent-500);
+  --lm-button-bg-tertiary-hover: var(--lm-color-theme-accent-bg);
+  --lm-button-bg-tertiary-active: var(--lm-color-theme-active-bg);
+  --lm-button-bg-skeleton: var(--lm-color-disabled-skeleton);
+  --lm-button-text: var(--lm-color-greys-a0);
+  --lm-button-text-secondary: var(--lm-color-accent-500);
+  --lm-button-text-tertiary: var(--lm-color-accent-500);
+  --lm-button-text-disabled: var(--lm-color-disabled-text);
+  --lm-button-focus-ring: var(--lm-color-focus-ring);
+
+  --lm-input-height: 52px;
+  --lm-input-radius: var(--lm-radius-control);
+  --lm-input-bg: var(--lm-color-greys-a0);
+  --lm-input-border-default: var(--lm-color-line-default);
+  --lm-input-border-hover: var(--lm-color-theme-hover);
+  --lm-input-border-active: var(--lm-color-accent-500);
+  --lm-input-border-error: var(--lm-color-status-alert-block);
+  --lm-input-text: var(--lm-color-text-body);
+  --lm-input-placeholder: var(--lm-color-text-placeholder);
+  --lm-input-label: var(--lm-color-text-body);
+  --lm-input-error-text: var(--lm-color-status-alert-block);
+  --lm-input-skeleton: var(--lm-color-disabled-skeleton);
+
+  --lm-pill-height: 44px;
+  --lm-pill-radius: var(--lm-radius-control);
+}

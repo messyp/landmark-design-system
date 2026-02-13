@@ -1,0 +1,111 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 32px;
+}
+
+h1 {
+  margin: 0;
+  color: var(--lm-color-text-header);
+  font-size: var(--lm-type-h1-size);
+  line-height: var(--lm-type-h1-line);
+  font-weight: var(--lm-type-h1-weight);
+}
+
+.intro {
+  margin: 8px 0 32px;
+  color: var(--lm-color-text-body-light);
+}
+
+.section-title {
+  margin: 32px 0 12px;
+  color: var(--lm-color-text-header);
+  font-size: var(--lm-type-h2-size);
+  line-height: var(--lm-type-h2-line);
+  font-weight: var(--lm-type-h2-weight);
+}
+
+.interactive {
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: var(--lm-color-greys-a0);
+  border: 1px solid var(--lm-color-line-default);
+}
+
+.interactive h2 {
+  margin: 0;
+  color: var(--lm-color-text-header);
+  font-size: var(--lm-type-h3-size);
+  line-height: var(--lm-type-h3-line);
+  font-weight: var(--lm-type-h3-weight);
+}
+
+.interactive p {
+  margin: 8px 0 16px;
+  color: var(--lm-color-text-body-light);
+}
+
+.interactive__row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.interactive__cell {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.interactive__label {
+  color: var(--lm-color-text-body-light);
+  font-size: var(--lm-type-caption-size);
+  line-height: var(--lm-type-caption-line);
+}
+
+.matrix {
+  display: grid;
+  grid-template-columns: 140px repeat(5, minmax(120px, 1fr));
+  gap: 14px 12px;
+  padding: 24px;
+  border: 2px dashed #8f66ff;
+  border-radius: 12px;
+  background: #ddd;
+}
+
+.matrix__header {
+  text-transform: capitalize;
+  color: var(--lm-color-text-body-light);
+  font-size: var(--lm-type-caption-size);
+  line-height: var(--lm-type-caption-line);
+}
+
+.matrix__label {
+  display: flex;
+  align-items: center;
+  color: var(--lm-color-text-body);
+  font-size: var(--lm-type-body-size);
+}
+
+.matrix__cell {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+}
+
+.input-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 24px;
+  border: 2px dashed #8f66ff;
+  border-radius: 12px;
+  background: #ddd;
+  margin-bottom: 24px;
+}
+
+.input-matrix__cell {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

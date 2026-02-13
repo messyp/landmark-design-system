@@ -1,0 +1,84 @@
+$lm-colors: (
+  accent-500: #ff7800,
+  theme-hover: #ff9332,
+  theme-active: #f3b072,
+  theme-accent-bg: #fcebdb,
+  theme-active-bg: #ffd6b2,
+  focus-ring: #1351d8,
+  greys-a0: #ffffff,
+  greys-a10: #e8ebf0,
+  ink-900: #0e2033,
+  ink-800: #192b3d,
+  ink-600: #5d6b7a,
+  ink-050: #f1f3f6,
+  text-placeholder: #a9b2bc,
+  line-default: #dde2e8,
+  disabled-text: #c3cad2,
+  disabled-bg: #dde2e8,
+  disabled-skeleton: #e7ebee,
+  status-alert-text: #da0134,
+  status-alert-block: #e31738,
+  status-alert-tint: #ffeced,
+  status-warning-text: #946a00,
+  status-warning-block: #ffcd00,
+  status-warning-tint: #fff9e6,
+  status-success-text: #00805e,
+  status-success-block: #00a97d,
+  status-success-tint: #e6faf2
+);
+
+$lm-space: (
+  xs: 12px,
+  sm: 16px,
+  md: 24px,
+  lg: 32px,
+  xl: 52px,
+  xxl: 80px
+);
+
+$lm-radius: (
+  control: 4px,
+  container: 8px
+);
+
+$lm-typography: (
+  display: (size: 46px, line: 60px, weight: 400),
+  h1: (size: 36px, line: 47px, weight: 600),
+  h2: (size: 28px, line: 36px, weight: 600),
+  h3: (size: 20px, line: 26px, weight: 600),
+  body: (size: 16px, line: 20px, weight: 400),
+  body-semibold: (size: 16px, line: 20px, weight: 600),
+  caption: (size: 14px, line: 18px, weight: 400)
+);
+
+$lm-font-family-base: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+$lm-shadow-lifted: 0 3px 70px rgba(0, 0, 0, 0.2);
+
+$lm-button: (
+  height: 52px,
+  min-width: 100px,
+  padding-x: 20px,
+  tertiary-padding-x: 4px,
+  icon-inset: 12px,
+  radius: map-get($lm-radius, control),
+  background-primary: map-get($lm-colors, accent-500),
+  background-hover: map-get($lm-colors, theme-hover),
+  background-active: map-get($lm-colors, theme-active),
+  background-skeleton: map-get($lm-colors, disabled-skeleton),
+  text: map-get($lm-colors, greys-a0),
+  text-disabled: map-get($lm-colors, disabled-text),
+  focus-ring: map-get($lm-colors, focus-ring)
+);
+
+$lm-input: (
+  height: 52px,
+  radius: map-get($lm-radius, control),
+  background: map-get($lm-colors, greys-a0),
+  border-default: map-get($lm-colors, line-default),
+  border-hover: map-get($lm-colors, theme-hover),
+  border-active: map-get($lm-colors, accent-500),
+  border-error: map-get($lm-colors, status-alert-block),
+  text: map-get($lm-colors, ink-800),
+  placeholder: map-get($lm-colors, text-placeholder),
+  skeleton: map-get($lm-colors, disabled-skeleton)
+);

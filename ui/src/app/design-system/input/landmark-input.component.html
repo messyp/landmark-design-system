@@ -1,0 +1,31 @@
+<div class="lm-input">
+  @if (isSkeleton) {
+    @if (showLabel) {
+      <div class="lm-input__label-skeleton"></div>
+    }
+    <div class="lm-input__field-skeleton"></div>
+  } @else {
+    @if (showLabel) {
+      <label class="lm-input__label">{{ label }}</label>
+    }
+
+    <input
+      type="text"
+      class="lm-input__field"
+      [ngClass]="inputClasses"
+      [value]="value"
+      [placeholder]="placeholder"
+      [disabled]="disabled"
+      [attr.aria-invalid]="isError"
+    />
+
+    @if (isError) {
+      <div class="lm-input__error">
+        <span class="lm-input__error-icon" aria-hidden="true">
+          <i class="fa-solid fa-circle-exclamation"></i>
+        </span>
+        <span>{{ errorMessage }}</span>
+      </div>
+    }
+  }
+</div>
